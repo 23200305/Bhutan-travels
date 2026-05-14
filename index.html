@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Bhutan Travels — Land of the Thunder Dragon</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link rel="preconnect" href="https://fonts.googleapis.com"/>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300;1,400&family=Josefin+Sans:wght@200;300;400&display=swap" rel="stylesheet"/>
+</head>
+<body>
+
+  <!-- NAV -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-logo">𖡼 Bhutan Travels</div>
+    <ul class="nav-links">
+      <li><a href="#hero">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#destinations">Destinations</a></li>
+      <li><a href="#gallery">Gallery</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="nav-burger" id="burger">&#9776;</div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <img src="images/hero.jpg" alt="Bhutan Tiger's Nest Monastery" class="hero-bg"/>
+    <div class="hero-content">
+      <p class="hero-tagline">The Kingdom of Happiness</p>
+      <h1 class="hero-title">Discover<br/><em>Bhutan</em></h1>
+      <p class="hero-sub">Where ancient valleys meet the sky, and every breath carries peace.</p>
+      <a href="#destinations" class="btn-primary">Explore Destinations</a>
+    </div>
+    <div class="hero-scroll">&#8595; Scroll</div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="about" id="about">
+    <div class="about-image-col">
+      <img src="images/monk.jpg" alt="Bhutanese monk" class="about-img"/>
+      <div class="about-badge">
+        <span class="badge-num">GNH</span>
+        <span class="badge-text">Gross National Happiness</span>
+      </div>
+    </div>
+    <div class="about-text-col">
+      <span class="section-label">About Bhutan</span>
+      <h2 class="section-title">The Last Himalayan Kingdom</h2>
+      <p>Nestled between India and China, the Kingdom of Bhutan is one of the world's most exclusive and enigmatic destinations. Governed by the principle of Gross National Happiness, Bhutan measures prosperity not in GDP, but in the well-being of its people and the preservation of its natural and cultural heritage.</p>
+      <p>With over 72% of its land under forest cover and a commitment to carbon negativity, Bhutan is a living testament to harmonious coexistence with nature. Its dzongs, monasteries, and festivals transport visitors to a world untouched by the rush of modernity.</p>
+      <div class="stats-row">
+        <div class="stat"><span>72%</span><p>Forest Cover</p></div>
+        <div class="stat"><span>3,988m</span><p>Avg. Altitude</p></div>
+        <div class="stat"><span>700K</span><p>Visitors/Year</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- DESTINATIONS -->
+  <section class="destinations" id="destinations">
+    <div class="section-header">
+      <span class="section-label">Where to Go</span>
+      <h2 class="section-title">Top Destinations</h2>
+    </div>
+    <div class="dest-grid">
+
+      <div class="dest-card" data-aos="fade-up">
+        <div class="dest-img-wrap">
+          <img src="images/tigernest.jpg" alt="Tiger's Nest Monastery"/>
+          <div class="dest-overlay">
+            <a href="#contact" class="dest-link">Plan Visit →</a>
+          </div>
+        </div>
+        <div class="dest-info">
+          <span class="dest-region">Paro District</span>
+          <h3>Tiger's Nest Monastery</h3>
+          <p>Perched dramatically on a 900m cliff, Paro Taktsang is Bhutan's most iconic landmark — a sacred monastery where Guru Rinpoche meditated in the 8th century.</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-aos="fade-up" style="--delay:0.15s">
+        <div class="dest-img-wrap">
+          <img src="images/punakha.jpg" alt="Punakha Dzong"/>
+          <div class="dest-overlay">
+            <a href="#contact" class="dest-link">Plan Visit →</a>
+          </div>
+        </div>
+        <div class="dest-info">
+          <span class="dest-region">Punakha Valley</span>
+          <h3>Punakha Dzong</h3>
+          <p>The "Palace of Great Happiness" stands at the confluence of two rivers, adorned with white-washed walls, golden roofs, and a breathtaking river garden.</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-aos="fade-up" style="--delay:0.3s">
+        <div class="dest-img-wrap">
+          <img src="images/dochula.jpg" alt="Dochula Pass"/>
+          <div class="dest-overlay">
+            <a href="#contact" class="dest-link">Plan Visit →</a>
+          </div>
+        </div>
+        <div class="dest-info">
+          <span class="dest-region">Thimphu–Punakha Road</span>
+          <h3>Dochula Pass</h3>
+          <p>At 3,100m, 108 memorial chortens dot a high mountain pass surrounded by prayer flags and, on clear days, panoramic views of the Himalayan peaks.</p>
+        </div>
+      </div>
+
+      <div class="dest-card" data-aos="fade-up" style="--delay:0.45s">
+        <div class="dest-img-wrap">
+          <img src="images/haa.jpg" alt="Haa Valley"/>
+          <div class="dest-overlay">
+            <a href="#contact" class="dest-link">Plan Visit →</a>
+          </div>
+        </div>
+        <div class="dest-info">
+          <span class="dest-region">Haa Valley</span>
+          <h3>Hidden Haa Valley</h3>
+          <p>One of Bhutan's least-visited valleys, Haa is a pristine landscape of yak herders, alpine meadows, and ancient white and black temples.</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- GALLERY -->
+  <section class="gallery" id="gallery">
+    <div class="section-header light">
+      <span class="section-label">Visual Journey</span>
+      <h2 class="section-title">Gallery</h2>
+    </div>
+    <div class="gallery-grid">
+      <div class="g-item tall"><img src="images/gallery1.jpg" alt="Bhutan landscape"/></div>
+      <div class="g-item"><img src="images/gallery2.jpg" alt="Festival dancers"/></div>
+      <div class="g-item"><img src="images/gallery3.jpg" alt="Prayer flags"/></div>
+      <div class="g-item wide"><img src="images/gallery4.jpg" alt="Mountain view"/></div>
+      <div class="g-item"><img src="images/gallery5.jpg" alt="Traditional village"/></div>
+    </div>
+  </section>
+
+  <!-- EXPERIENCE STRIP -->
+  <section class="experience">
+    <div class="exp-item">
+      <div class="exp-icon">🏔️</div>
+      <h4>Trekking</h4>
+      <p>From the Snowman Trek to easy valley walks — trails for every adventurer.</p>
+    </div>
+    <div class="exp-item">
+      <div class="exp-icon">🎭</div>
+      <h4>Festivals</h4>
+      <p>Witness the vibrant Tsechu festivals, masked dances, and ancient rituals.</p>
+    </div>
+    <div class="exp-item">
+      <div class="exp-icon">🍜</div>
+      <h4>Cuisine</h4>
+      <p>Savor Ema Datshi — the spicy chili cheese stew that is Bhutan's national dish.</p>
+    </div>
+    <div class="exp-item">
+      <div class="exp-icon">🧘</div>
+      <h4>Wellness</h4>
+      <p>Hot stone baths, meditation retreats, and forest healing — pure restoration.</p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section class="contact" id="contact">
+    <div class="contact-inner">
+      <span class="section-label">Get in Touch</span>
+      <h2 class="section-title">Plan Your Journey</h2>
+      <p class="contact-sub">Let us craft your dream Bhutan experience. Every trip is custom-designed.</p>
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" placeholder="Your Name" required/>
+          <input type="email" placeholder="Email Address" required/>
+        </div>
+        <input type="text" placeholder="Preferred Travel Dates"/>
+        <select>
+          <option value="" disabled selected>Select a Destination</option>
+          <option>Tiger's Nest Monastery</option>
+          <option>Punakha Dzong</option>
+          <option>Dochula Pass</option>
+          <option>Haa Valley</option>
+          <option>Full Bhutan Tour</option>
+        </select>
+        <textarea placeholder="Tell us about your dream trip..." rows="4"></textarea>
+        <button type="submit" class="btn-primary">Send Enquiry</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="footer-top">
+      <div class="footer-brand">
+        <div class="nav-logo">𖡼 Bhutan Travels</div>
+        <p>Curating authentic Himalayan journeys<br/>since 2010. Licensed by the Tourism<br/>Council of Bhutan.</p>
+      </div>
+      <div class="footer-links">
+        <h5>Quick Links</h5>
+        <a href="#about">About Bhutan</a>
+        <a href="#destinations">Destinations</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#contact">Contact</a>
+      </div>
+      <div class="footer-links">
+        <h5>Practical Info</h5>
+        <a href="#">Visa & Entry</a>
+        <a href="#">Best Time to Visit</a>
+        <a href="#">Travel Tips</a>
+        <a href="#">Sustainability</a>
+      </div>
+      <div class="footer-contact">
+        <h5>Contact</h5>
+        <p>📧 hello@bhutantravels.com</p>
+        <p>📞 +975 2 334 566</p>
+        <p>📍 Thimphu, Bhutan</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2026 Bhutan Travels. All rights reserved.</p>
+      <p>Made with ❤️ for the Land of the Thunder Dragon</p>
+    </div>
+  </footer>
+
+  <div class="toast" id="toast">✔ Message sent! We'll be in touch soon.</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
